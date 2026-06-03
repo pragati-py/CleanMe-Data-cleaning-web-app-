@@ -1,0 +1,240 @@
+/* =====================================================
+   MAIN APP
+===================================================== */
+
+.stApp {
+
+    background-color: #0E1117;
+    color: #E6E6FA;
+}
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+[data-testid="stSidebar"] {
+
+    background-color: #161B22;
+    border-right: 2px solid #520698;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.stButton > button {
+
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid #520698;
+    background-color: #161B22;
+    color: #E6E6FA;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+
+.stButton > button:hover {
+
+    background-color: #520698;;
+    color: white;
+    box-shadow: 0px 0px 15px #520698;
+}
+
+/* =====================================================
+   EXPANDERS
+===================================================== */
+
+.streamlit-expanderHeader {
+
+    background-color: #161B22;
+    border-radius: 10px;
+    border: 1px solid #520698;
+    color: #E6E6FA;
+    font-weight: bold;
+}
+
+/* =====================================================
+   INPUT BOXES
+===================================================== */
+
+.stTextInput input {
+
+    border: 2px solid #520698;
+    border-radius: 10px;
+    background-color: #161B22;
+    color: #E6E6FA;
+}
+
+/* =====================================================
+   SELECT BOXES
+===================================================== */
+
+div[data-baseweb="select"] {
+
+    border: 2px solid #520698;
+    border-radius: 10px;
+}
+
+/* =====================================================
+   DATAFRAME
+===================================================== */
+
+[data-testid="stDataFrame"] {
+
+    border: 2px solid #520698;
+    border-radius: 10px;
+}
+
+/* =====================================================
+   TABS
+===================================================== */
+
+button[data-baseweb="tab"] {
+
+    background-color: #161B22;
+    border-radius: 10px;
+    color: #E6E6FA;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* ACTIVE TAB */
+
+button[data-baseweb="tab"][aria-selected="true"] {
+
+    background-color: #706fdd;
+    color: white;
+    box-shadow: 0px 0px 10px #520698;
+}
+
+/* =====================================================
+   METRICS
+===================================================== */
+
+[data-testid="metric-container"] {
+
+    background-color: #161B22;
+    border: 1px solid #520698;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(168,85,247,0.3);
+}
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+.stSuccess {
+
+    border-radius: 10px;
+    border: 1px solid #520698;
+}
+
+/* =====================================================
+   WARNING MESSAGE
+===================================================== */
+
+.stWarning {
+
+    border-radius: 10px;
+    border: 1px solid #520698;
+}
+
+/* =====================================================
+   INFO MESSAGE
+===================================================== */
+
+.stInfo {
+
+    border-radius: 10px;
+    border: 1px solid #520698;
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+
+    background: #161B22;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #520698;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #C084FC;
+}
+
+/* =====================================================
+   RADIO BUTTON SELECTED COLOR
+===================================================== */
+
+.stRadio > div {
+
+    color: #9474df;
+}
+
+/* =====================================================
+   CHECKBOX TICK COLOR
+===================================================== */
+
+input[type="checkbox"]:checked {
+
+    accent-color: #9474df;
+}
+
+/* =====================================================
+   RADIO BUTTON COLOR
+===================================================== */
+
+input[type="radio"] {
+
+    accent-color: #9474df;
+}
+
+/* =====================================================
+   SELECTBOX HIGHLIGHT
+===================================================== */
+
+div[data-baseweb="select"] * {
+
+    color: #84e2f1;
+}
+
+
+/* =====================================================
+   DOWNLOAD BUTTON
+===================================================== */
+
+.stDownloadButton > button {
+
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid #520698;
+    background-color: #161B22;
+    color: #E6E6FA;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* DOWNLOAD BUTTON HOVER */
+
+.stDownloadButton > button:hover {
+
+    background-color: #706fdd;
+    color: white;
+    box-shadow: 0px 0px 15px #520698;
+}
+
